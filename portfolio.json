@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T16:57:26Z",
-  "price_date": "2026-12-23",
+  "generated_at": "2026-12-24T16:56:33Z",
+  "price_date": "2026-12-24",
   "source": "J-Quants API V2（JPX公式・未調整終値）",
   "holdings": [
     {
@@ -9,10 +9,10 @@
       "shares": 50,
       "avg_cost": 2620.0,
       "cost_basis": 131000,
-      "price": 6570.0,
-      "value": 328500,
-      "gain": 197500,
-      "gain_pct": 150.76,
+      "price": 6930.0,
+      "value": 346500,
+      "gain": 215500,
+      "gain_pct": 164.5,
       "purchases": [
         {
           "date": "2026-07-31",
@@ -27,10 +27,10 @@
       "shares": 12,
       "avg_cost": 6240.0,
       "cost_basis": 74880,
-      "price": 6129.0,
-      "value": 73548,
-      "gain": -1332,
-      "gain_pct": -1.78,
+      "price": 6176.0,
+      "value": 74112,
+      "gain": -768,
+      "gain_pct": -1.03,
       "purchases": [
         {
           "date": "2026-05-25",
@@ -42,8 +42,8 @@
   ],
   "totals": {
     "cost_basis": 205880,
-    "value": 402048,
-    "gain": 196168,
-    "gain_pct": 95.28
+    "value": 420612,
+    "gain": 214732,
+    "gain_pct": 104.3
   }
 }
